@@ -1,0 +1,8 @@
+Case,Scenario,Expected payment,Expected order,Expected access,Observed payment,Observed order,Observed access,Evidence reference,Result,Notes
+T01,Successful capture,Captured,Paid,Active,,,,,Untested,
+T02,Cancelled checkout,Unpaid,Not paid,Inactive,,,,,Untested,
+T03,Full refund,Fully refunded,Refunded,Per policy,,,,,Untested,
+T04,Partial refund,Partly refunded,Per policy,Per policy,,,,,Untested,
+T05,Duplicate event,One capture,One order,One grant,,,,,Untested,
+T06,Dispute,Disputed,Per policy,Per policy,,,,,Untested,
+T07,Missing evidence,Unknown,Unknown,Unknown,,,,,Untested,
